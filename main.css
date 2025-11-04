@@ -1,0 +1,75 @@
+body {
+    background-color: antiquewhite;
+}
+
+.search {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 600px;
+    font-size: 18px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.seatGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+    justify-content: space-evenly;
+    width: 400px;
+    font-size: 18px;
+    border: 0.6px solid black;
+    border-radius: 10px;
+    padding: 3px;
+    margin-left: 30px;
+}
+
+.bookTicket {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    margin-left: 30px;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.btnBook {
+    width: 100px;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.name {
+    margin-top: 30px;
+    font-size: 30px;
+    margin-left: 30px;
+}
+
+.checkBtn {
+    width: 100px;
+    margin-left: 30px;
+}
+
+#totalPrice {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+table,
+th,
+td {
+    border: 1px solid black;
+    text-align: center;
+    width: 400px
+}
+
+td,
+th {
+    padding: 8px;
+}
+
+.tableForTickets {
+    margin-left: 30px;
+    margin-top: 40px;
+}
